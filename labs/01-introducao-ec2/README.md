@@ -25,7 +25,6 @@ yum -y install httpd
 systemctl enable httpd
 systemctl start httpd
 echo '<html><h1>Olá do seu servidor web!</h1></html>' > /var/www/html/index.html
-...
 
 ## Prints
 ![Print 01](01.png)
