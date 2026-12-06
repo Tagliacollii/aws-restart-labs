@@ -18,21 +18,10 @@ EC2 (t3.micro -> t3.small) + Grupo de Segurança + Volume EBS (8 GiB -> 10 GiB) 
 - Armazenamento: 8 GiB (padrão)
 - Proteção contra término: Ativada
 - Dados do usuário (User Data):
+
 ```bash
 #!/bin/bash
 yum -y install httpd
 systemctl enable httpd
 systemctl start httpd
 echo '<html><h1>Olá do seu servidor web!</h1></html>' > /var/www/html/index.html
-...
-
-## Prints
-![Print 01](01.png)
-![Print 02](02.png)
-![Print 03](03.png)
-![Print 04](04.png)
-![Print 05](05.png)
-![Print 06](06.png)
-![Print 07](07.png)
-![Print 08](08.png)
-![Print 09](09.png)
